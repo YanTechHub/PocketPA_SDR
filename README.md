@@ -22,6 +22,8 @@
    · 
   <a href="examples/PocketPA%20SDR%20Firmware%20Flashing%20%26%20Brick%20Recovery%20Guide%20V1.0_EN/PocketPA%20SDR%20Firmware%20Flashing%20%26%20Brick%20Recovery%20Guide%20V1.0_EN.pdf"><strong>Firmware Guide</strong></a>
    · 
+  <a href="docs/PocketPA%20SDR%20Out-of-Box%20Quick%20Test%20Guide%20V1.1.docx"><strong>Quick Test Guide</strong></a>
+   · 
   <a href="tools/readme.md"><strong>Tools & Drivers</strong></a>
 </p>
 
@@ -117,7 +119,7 @@ Hardware design files are available in [hardware/](hardware/); the [schematic PD
 | PocketPA SDR unit                | Metal enclosure, labeled panel, and TX/RX protective caps                                                      |
 | USB Type-C data cable            | Must support data transfer; charge-only cables are not supported                                               |
 | SMA antenna(s)                   | Quantity per order and packing list                                                                            |
-| Quick Test Guide                 | [V1.1 out-of-box verification and loopback procedure](docs/PocketPA SDR Out-of-Box Quick Test Guide V1.1.docx) |
+| Quick Test Guide                 | [V1.1 out-of-box verification and loopback procedure](docs/PocketPA%20SDR%20Out-of-Box%20Quick%20Test%20Guide%20V1.1.docx) |
 | Electronic documentation package | Schematic, board guide, firmware package, flashing tools, drivers, host software, and PCB files                |
 
 Accessory quantities and delivery format depend on the order configuration; check the packing list for the exact contents.
@@ -231,7 +233,7 @@ The board uses a PocketPA-specific firmware package. It is compatible with the P
 | ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Product Specification                      | [PDF](docs/PocketPA_SDR_Product%20Specifications_EN.pdf)                                                                                                                                 |
 | Firmware Flashing and Brick Recovery Guide | [V1.0 PDF](examples/PocketPA%20SDR%20Firmware%20Flashing%20%26%20Brick%20Recovery%20Guide%20V1.0_EN/PocketPA%20SDR%20Firmware%20Flashing%20%26%20Brick%20Recovery%20Guide%20V1.0_EN.pdf) |
-| Quick Test Guide                           | [V1.1; supplied with the product](docs/PocketPA SDR Out-of-Box Quick Test Guide V1.1.docx)                                                                                               |
+| Quick Test Guide                           | [English V1.1](docs/PocketPA%20SDR%20Out-of-Box%20Quick%20Test%20Guide%20V1.1.docx) · [Russian V1.1](docs/PocketPA%20SDR%20Quick%20Test%20Guide%20V1.1_RU.docx)                                                                                               |
 | System Block Diagram                       | [PNG](image/PocketPA_SDR_System%20Block%20Diagram_EN.png)                                                                                                                                |
 | Schematic                                  | [PDF](hardware/sch/PocketPA_SDR_V1.0.pdf)                                                                                                                                                |
 | PCB Layout                                 | [Altium PcbDoc](hardware/pcb/PocketPA_SDR_PCB.PcbDoc)                                                                                                                                    |
